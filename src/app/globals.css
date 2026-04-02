@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nebula-purple: #818CF8;
+  --color-deep-space-blue: #1E1B4B;
+  --color-stellar-cyan: #22D3EE;
+  
+  --font-sans: var(--font-jakarta), sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+@layer base {
+  body {
+    background: radial-gradient(circle at 50% 50%, var(--color-deep-space-blue) 0%, #000000 100%);
+    color: var(--foreground);
+    min-height: 100vh;
+    /* Hide scrollbars for an immersive "OS-like" feel */
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  ::selection {
+    background-color: var(--color-nebula-purple);
+    color: #ffffff;
+  }
+}
